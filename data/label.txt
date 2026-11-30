@@ -1,0 +1,9 @@
+sample,label
+group1_1,0
+group1_2,0
+group1_3,0
+group1_4,0
+group2_1,1
+group2_2,1
+group2_3,1
+group2_4,1
